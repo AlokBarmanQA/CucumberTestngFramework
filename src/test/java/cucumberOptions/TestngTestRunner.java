@@ -1,12 +1,10 @@
 package cucumberOptions;
 
-import org.testng.annotations.DataProvider;
-
 import io.cucumber.testng.AbstractTestNGCucumberTests;
 import io.cucumber.testng.CucumberOptions;
 
 @CucumberOptions(features = "features", glue = "stepDefinitions", monochrome = true, plugin = {
-		"html:target/cucumber.html", "json:target/cucumber.json"
+		"html:test-output/cucumber.html", "json:test-output/cucumber.json"
 		}
 		, tags="@regression", dryRun=false
 				)
